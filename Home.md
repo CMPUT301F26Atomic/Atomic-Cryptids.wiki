@@ -4,8 +4,8 @@ Welcome to the Wiki. Below is the breakdown of roles and links to the four proje
 
 | Role | Name |
 | --- | --- |
-| Product Backlog | Mason Fenna | Khush Harman Singh Sekhon | 
-| UI Mockups and Storyboard | Seps Sepahvand | Anshul Sharma | 
+| Product Backlog | Mason Fenna and Khush Harman Singh Sekhon | 
+| UI Mockups and Storyboard | Seps Sepahvand and Anshul Sharma | 
 | CRC Cards | Colton Tumoth |
 | Wiki Structure and Tool Use | Luke Frayne |
 
