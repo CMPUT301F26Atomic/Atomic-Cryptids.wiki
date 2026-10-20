@@ -1,6 +1,6 @@
 ## User Story to Screen Traceability Table
 
-US # | Story | Mockups | Storyboards
+US | Story | Mockups | Storyboards
 -- | -- | -- | --
 01.01.01 | Search for campsites | M2, M3 | S1
 01.01.02 | Filter campsites by location, date, and number of guests | M2 | S1
@@ -70,3 +70,24 @@ US # | Story | Mockups | Storyboards
 03.12.01 | Review logs of all messages from campsite owners to entrants who reserved their campsite | M18 | S3
 
 ## Reverse View Table
+Screen | Name | User stories
+-- | -- | --
+M1 | First launch / role selection | 01.09.01, 03.11.01
+M2 | Campsite search and filters | 01.01.01, 01.01.02
+M3 | Campsite results list | 01.01.01, 01.01.03, 01.01.04
+M4 | Campsite details (join / leave waiting list, rate) | 01.01.05, 01.01.06, 01.02.01, 01.02.02, 01.12.01, 01.13.01, 01.13.02
+M5 | Scan QR code | 01.12.01
+M6 | Notifications | 01.03.01, 01.03.02, 01.05.01, 01.07.02
+M7 | You won: choose dates and confirm (or decline) | 01.04.01, 01.04.02, 01.04.03, 01.05.01, 02.11.01
+M8 | My reservations (active / past) and cancel dialog | 01.05.02, 01.06.01, 01.06.02, 01.07.01, 01.07.02, 01.14.01
+M9 | Profile and settings | 01.07.03, 01.08.01, 01.08.02, 01.10.01, 01.11.01
+M10 | My campsites (owner) | 02.01.01, 02.03.01
+M11 | Register / edit campsite | 02.01.01, 02.01.02, 02.01.03
+M12 | Campsite details, QR code and booked dates (owner) | 02.01.04, 02.02.01, 02.06.01
+M13 | Create / edit lottery | 02.04.01, 02.04.02, 02.02.02, 02.04.03, 02.04.04, 02.04.05, 02.04.06, 02.04.07
+M14 | Waiting list and send notification | 02.05.01, 02.09.01, 02.10.01, 02.10.02
+M15 | Reservations (active / past / cancelled) and reject dialog | 02.07.01, 02.07.02, 02.07.03, 02.08.01, 02.12.01
+M16 | Messages | 01.14.01, 02.12.01
+M17 | Admin: browse and remove | 03.01.01, 03.02.01, 03.03.01, 03.04.01, 03.05.01, 03.06.01, 03.07.01, 03.09.01, 03.10.01
+M18 | Admin: notification and message logs | 03.08.01, 03.12.01
+
