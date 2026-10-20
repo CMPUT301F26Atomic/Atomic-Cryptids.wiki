@@ -14,7 +14,6 @@ Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort r
 | 5 | a few days but less than a week |
 | 8 | more than a week |
 
-Risk is estimated based on the skills and knowledge of the assigned team members for a task. Risk is assigned high when there is little pre-existing knowledge across the team members for implementing that task or the requirement is vague and needs interpretation. Risk is medium when any data interacts with external services such as Firestore or the number of steps for some task is long or hard to test. Risk is low when the task is mostly to show data on a screen.
 
 ## Project Board
 
