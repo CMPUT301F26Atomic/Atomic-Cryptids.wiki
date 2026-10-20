@@ -12,7 +12,7 @@ Conventions: green filled button = primary action; shaded button = secondary; re
 
 1. No need for account creation
 
-2. An admin profile is able to switch so that they can be owner or entrant
+2. An admin profile is able to switch so that they can be owner or camper
 
 3. Users could use the app from any of the three entry points. 
 
@@ -24,7 +24,7 @@ Covers: US 01.09.01, 03.11.01
 
 1. win notification opens M7
 
-2. Reservation confirmed after the entrant confirmed in M7. cancellation confirmations arrive the same way.
+2. Reservation confirmed after the camper confirmed in M7. cancellation confirmations arrive the same way.
 
 3. Lose notifications, informational only.
 
@@ -49,7 +49,7 @@ Covers: US 01.03.01, 01.03.02, 01.05.01, 01.07.02
 Covers: US 01.07.03, 01.08.01, 01.08.02, 01.10.01, 01.11.01
 
 
-## Entrant
+## Camper
 ### M2 Campsite search and filters
 <img width="303" height="733" alt="M2 campsite search" src="https://github.com/user-attachments/assets/66d7d980-cf56-4f2b-81c0-de6e3b93ab34" />
 
@@ -262,7 +262,7 @@ Covers: US 03.01.01 to 03.07.01, 03.09.01, 03.10.01
 
 2. Lottery results sent
 
-3. Owner to entrant messages
+3. Owner to camper messages
 
 4. Export to CSV for offline view
 
