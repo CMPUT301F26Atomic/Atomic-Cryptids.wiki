@@ -38,6 +38,27 @@ Conventions: green filled button = primary action; shaded button = secondary; re
 
 ## Campsite Owner
 
+### M10 Campsites
+<img width="285" height="621" alt="M10 my campsites" src="https://github.com/user-attachments/assets/4b2f76bc-293c-461b-86cf-cfd8286228c2" />
+
+### M11 Register / edit campsite
+<img width="321" height="688" alt="M11 campsite register" src="https://github.com/user-attachments/assets/ccd1df8f-7ca4-4ed6-9c2b-4c83c04109e5" />
+
+### M12 Campsite details
+<img width="321" height="689" alt="M12 campsite details" src="https://github.com/user-attachments/assets/b5596cbc-0ff5-4620-a256-1432b04981c9" />
+
+### M13 create/edit lottery
+<img width="283" height="623" alt="M13 create lottery" src="https://github.com/user-attachments/assets/c5c0158f-443c-4249-976e-ad7966b2a270" />
+
+### M14 Waiting list
+<img width="320" height="690" alt="M14 waiting list" src="https://github.com/user-attachments/assets/cf407ccf-ba67-4e0b-885f-612dcea653c3" />
+
+### M15 reservations and reject dialog
+<img width="317" height="697" alt="M15 Reservations and rejects" src="https://github.com/user-attachments/assets/b73463be-3b88-4126-82bd-9bb9d4e0fa4f" />
+
+### M16 Messages
+<img width="317" height="695" alt="M16 messages" src="https://github.com/user-attachments/assets/c48ad609-fb5e-46fb-8c74-cf0b9180311e" />
+
 
 
 
