@@ -1,4 +1,4 @@
-## Scenario 1/3 - Entrant
+## Scenario 1/3 - Camper
 <img width="700" height="800" alt="301 Project Storyboards" src="https://github.com/user-attachments/assets/a86e9bc9-3b57-4d33-97e3-967d61a8306e" />
 
 ## Scenario 2 - Campsite Owner
