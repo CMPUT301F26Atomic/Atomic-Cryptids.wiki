@@ -139,23 +139,106 @@ Covers: US 01.05.02, 01.06.01, 01.06.02, 01.07.01, 01.07.02, 01.14.01
 ### M10 Campsites
 <img width="285" height="621" alt="M10 my campsites" src="https://github.com/user-attachments/assets/4b2f76bc-293c-461b-86cf-cfd8286228c2" />
 
+1. One card per campsite with lottery status and waiting list
+
+2. A campsite without lottery still shown
+
+3. Entry to M1
+
+Covers: US 02.01.01, 02.03.01
+
+
+
 ### M11 Register / edit campsite
 <img width="321" height="688" alt="M11 campsite register" src="https://github.com/user-attachments/assets/ccd1df8f-7ca4-4ed6-9c2b-4c83c04109e5" />
+
+1. Name, description/amenities, maximum occupancy, price
+
+2. Map pin for the geolocation
+
+3. Optional promotional image
+
+4. Tags
+
+5. Publish or save as draft
+
+Covers: US 02.01.01, 02.01.02, 02.01.03
+
+
 
 ### M12 Campsite details
 <img width="321" height="689" alt="M12 campsite details" src="https://github.com/user-attachments/assets/b5596cbc-0ff5-4620-a256-1432b04981c9" />
 
+1. Tabs: Details, QR code and dates
+
+2. QR code auto generated with options to download
+
+3. Calendar for booking
+
+4. Edit campsite or publish
+
+Covers: US 02.01.04, 02.02.01, 02.06.01
+
+
+
 ### M13 create/edit lottery
 <img width="283" height="623" alt="M13 create lottery" src="https://github.com/user-attachments/assets/c5c0158f-443c-4249-976e-ad7966b2a270" />
+
+1. One or more campsites in the lottery. Other owners is optional
+
+2. Registration period
+
+3. Booking period
+
+4. Number of winners
+
+5. Waiting list capacity
+
+6. Publish or save. 
+
+Covers: US 02.02.02, 02.04.01 to 02.04.07
+
+
+
 
 ### M14 Waiting list
 <img width="320" height="690" alt="M14 waiting list" src="https://github.com/user-attachments/assets/cf407ccf-ba67-4e0b-885f-612dcea653c3" />
 
+1. Lottery status and the scheduled automatic draw time
+
+2. Notify everyone
+
+3. History of sent notifications
+
+4. Manual draw for testing purposes
+
+Covers: US 02.05.01, 02.09.01, 02.10.01, 02.10.02
+
+
+
 ### M15 reservations and reject dialog
 <img width="317" height="697" alt="M15 Reservations and rejects" src="https://github.com/user-attachments/assets/b73463be-3b88-4126-82bd-9bb9d4e0fa4f" />
 
+1. Active, past and cancelled tabs
+
+2. Per reservation actions: message and reject
+
+3. Reject dialog with given reason (Fire)
+
+Covers: US 02.07.01, 02.07.02, 02.07.03, 02.08.01, 02.12.01
+
+
+
 ### M16 Messages
 <img width="317" height="695" alt="M16 messages" src="https://github.com/user-attachments/assets/c48ad609-fb5e-46fb-8c74-cf0b9180311e" />
+
+1. Every conversation is attached to one reservation and replies are connected
+
+2. Replies are connected to conversation thread
+
+3. Send option
+
+Covers: US 01.14.01, 02.12.01
 
 
 
