@@ -1,8 +1,9 @@
 ## Scenario 1/3 - Entrant
-<img width="300" height="400" alt="301 Project Storyboards" src="https://github.com/user-attachments/assets/a86e9bc9-3b57-4d33-97e3-967d61a8306e" />
+<img width="600" height="800" alt="301 Project Storyboards" src="https://github.com/user-attachments/assets/a86e9bc9-3b57-4d33-97e3-967d61a8306e" />
 
 ## Scenario 2 - Campsite Owner
-<img width="300" height="500" alt="301 Project Storyboards-2" src="https://github.com/user-attachments/assets/8cfd041f-9d4e-4222-ac3f-b1817c3eaaa1" />
+<img width="600" height="900" alt="Storyboard2_Campsite_Owner" src="https://github.com/user-attachments/assets/4683184b-39af-4c75-bfc9-d25138de8cb2" />
+
 
 ## Scenario 4 - Admin
-<img width="300" height="400" alt="301 Project Storyboards-3" src="https://github.com/user-attachments/assets/7126e745-b3e7-4b2c-af0a-76eba5fa27d7" />
+<img width="600" height="800" alt="Storyboard3_Admin" src="https://github.com/user-attachments/assets/c9c1cbd4-9973-4c33-9dfd-3e93495db136" />
