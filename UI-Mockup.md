@@ -1,7 +1,7 @@
 ## UI Mockups
 Here every main screen and dialog is posted. Images are labeled with numbered markers and circles to indicate which state of the app is the user is in. 
 
-Conventions: green filled button = primary action; shaded button = secondary; red = destructive; a dimmed text inside a white box = profile info or dialog input options; underlined text = toggle options.
+Conventions: green filled button = primary action; shaded button = secondary; red = destructive; a dimmed text inside a white box = profile info or dialog input options; underlined text = toggle options. Image an Map Icons = indicate where users are able to upload info.
 
 
 ## Shared Screens
