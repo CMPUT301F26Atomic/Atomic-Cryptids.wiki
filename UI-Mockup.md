@@ -9,32 +9,86 @@ Conventions: green filled button = primary action; shaded button = secondary; re
 
 ### M1 Launch and Role selection
 <img width="354" height="768" alt="M1 launch" src="https://github.com/user-attachments/assets/cd93fb92-ac1c-4af3-8e53-b703ca7edd99" />
+1. No need for account creation
+2. An admin profile is able to switch so that they can be owner or entrant
+3. Users could use the app from any of the three entry points. 
+Covers: US 01.09.01, 03.11.01
 
 
 ### M6 notifications
 <img width="365" height="785" alt="M6 notifications" src="https://github.com/user-attachments/assets/a0d0818c-7dcd-45eb-be7b-d5122fc12ed8" />
+1. win notification opens M7
+2. Reservation confirmed after the entrant confirmed in M7. cancellation confirmations arrive the same way.
+3. Lose notifications, informational only.
+4. Opt out lives in profile. 
+Covers: US 01.03.01, 01.03.02, 01.05.01, 01.07.02
+
 
 ### M9 profile and settings
 <img width="371" height="790" alt="M9 Profile settings" src="https://github.com/user-attachments/assets/120b9373-a64e-444d-a104-40c16b5e9cb5" />
+1. Profile image can be changed here
+2. Name email and other details
+3. Notification opt-out toggle
+4. App policy and guidelines
+5. Delete profile and it asks for confirmation
+Covers: US 01.07.03, 01.08.01, 01.08.02, 01.10.01, 01.11.01
+
 
 ## Entrant
 ### M2 Campsite search and filters
 <img width="303" height="733" alt="M2 campsite search" src="https://github.com/user-attachments/assets/66d7d980-cf56-4f2b-81c0-de6e3b93ab34" />
+1. Free-text search using campsite name and park
+2. Filter are shown
+3. Extra tag options for search refinement
+4. Runs the search and opens M3
+Covers: US 01.01.01, 01.01.02
+
 
 ### M3 Results list
 <img width="330" height="707" alt="M3 search results" src="https://github.com/user-attachments/assets/34bee49f-bb2a-4661-a450-ece80074a9aa" />
+1. Activate filters are repeated so the user knows why the results appear
+2. Cards show name an active Lottery badge.
+3. Campsites without lottery are still shown
+Covers: US 01.01.01, 01.01.03, 01.01.04
+
+
 
 ### M4 Campsite details
 <img width="363" height="782" alt="M4 campsite details" src="https://github.com/user-attachments/assets/6b1c2b95-516e-4170-9444-63a2540557b8" />
+1. Image uploaded by owner
+2. Rating summery and the entry point to rate campsite and optional review text 
+3. Map with location 
+4. Lottery card: registration closed, booking window, number of winners, waiting list size 
+5. Join the waiting list 
+6. Leave the waiting list
+Covers: US 01.01.05, 01.01.06, 01.02.01, 01.02.02, 01.12.01 (reached from M5), 01.13.01, 01.13.02
+
 
 ### M5 QR scan 
 <img width="350" height="764" alt="M5 scan QR code" src="https://github.com/user-attachments/assets/8accd299-2edd-421c-beb2-c3575ff3c796" />
+1. Camera preview 
+2. valid QR code navigates to M4
+3. Manual entry fallback for a damaged poster
+Covers: US 01.12.01
+
 
 ### M7 Lottery won: confirmation and decline
 <img width="367" height="783" alt="M7 Won the lottery" src="https://github.com/user-attachments/assets/7d7d402d-6ed2-458a-b8b6-b8159f79163e" />
+1. Deadline to respond from lottery period
+2. Campsite selector, only enabled for multi lotteries
+3. Rules and policy acknowledgement
+4. Rules and policy acknowledgement
+5. Confirm creates the reservations and a confirmation. Decline releases the spot
+Covers: US 01.04.01, 01.04.02, 01.04.03, 01.05.01, 02.11.01
+
 
 ### M8 reservations and cancelations  
 <img width="367" height="786" alt="M8 scanel my reservation" src="https://github.com/user-attachments/assets/ae0e57c9-8d0a-4718-9f05-a3c414413953" />
+1. Active and past tabs. Rejected and cancelled reservations
+2. Per reservations actions (including CSV conversion, messaging owner and cancel)
+3. Cancel dialog explains what happened
+Covers: US 01.05.02, 01.06.01, 01.06.02, 01.07.01, 01.07.02, 01.14.01
+
 
 ## Campsite Owner
 
