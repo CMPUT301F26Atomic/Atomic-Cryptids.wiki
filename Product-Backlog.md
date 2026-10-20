@@ -1,8 +1,20 @@
 ## Backlog Summary
 
-**60 user stories** from the [project description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html). Each story has one github issue. **32 stories** are planned for project part 3.  
+**66 user stories** from the [project description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html). Each story has one github issue. **32 stories** are planned for project part 3.  
 
 Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort required considering the perceived complexity of the acceptance criteria. Stories which required a simple feature such as searching or entering information had the lowest story points. Stories using technologies we have never used before such as notifications had the highest story points. Risk level was determined by the whether there is any unknown technology or potential to break the database if the feature does not work properly. The stories assigned for the halfway point were determined by which features are essential for the core functionality of the app. We intend for the app to be able to have core functionality working such as browsing campsites, going through the whole lottery process and booking campsites. 
+
+## Story Point Estimate
+
+| Points | Meaning |
+| --- | ----|
+| 1 | no unknowns, few minutes to hours|
+| 2 | few hours but less than a day |
+| 3 | about one day |
+| 5 | a few days but less than a week |
+| 8 | more than a week |
+
+Risk is estimated based on the skills and knowledge of the assigned team members for a task. Risk is assigned high when there is little pre-existing knowledge across the team members for implementing that task or the requirement is vague and needs interpretation. Risk is medium when any data interacts with external services such as Firestore or the number of steps for some task is long or hard to test. Risk is low when the task is mostly to show data on a screen.
 
 ## Project Board
 
