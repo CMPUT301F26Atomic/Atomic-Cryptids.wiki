@@ -10,7 +10,7 @@ Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort r
 
 ## User stories
 
-### Entrant
+### Camper
 
 | US | Story | Points | Risk | Halfway | Issue |
 | -- | ----- | ------ | ---- | ------- | ----- |
