@@ -25,13 +25,14 @@ Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort r
 | 01.03.01 | As an entrant, I want to receive a notification when I win the campsite lottery. | 3 | medium | no | #9 |
 | 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | 3 | medium | no | #10 |
 | 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 2 | medium | yes | #11 |
-| 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 5 | high | yes | #12 | 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | 2 | low | yes | #13 | 
+| 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 5 | high | yes | #12 |
+| 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me. | 2 | low | yes | #13 | 
 | 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 2 | low | no | #14 |
 | 01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. | 2 | low | no | #15 |
 | 01.06.01 | As an entrant, I want to view a list of my active reservations. | 2 | low | yes | #16 |
 | 01.06.02 | As an entrant, I want to view a list of my past reservations. | 3 | low | no | #17 |
 | 01.07.01 | As an entrant, I want to cancel my campsite reservation. | 5 | medium | yes | #18 |
-| 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 2 | low | #19 |
+| 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 2 | low | no | #19 |
 | 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 1 | low | yes | #20 |
 | 01.08.01 | As an entrant, I want to delete my profile. | 1 | medium | yes | #21 |
 | 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 5 | high | no | #22 |
