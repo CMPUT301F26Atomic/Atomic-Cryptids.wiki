@@ -240,6 +240,33 @@ Covers: US 02.07.01, 02.07.02, 02.07.03, 02.08.01, 02.12.01
 
 Covers: US 01.14.01, 02.12.01
 
+## Admin
+
+### M17 Admin deletion
+<img width="313" height="550" alt="M17 admin deletion" src="https://github.com/user-attachments/assets/b7b15dec-e9a9-44d8-a380-7695816dac38" />
+
+1. Tabs for campsites, profiles, images and owners
+
+2. Every row has a remove option, rating and reviews
+
+3. Confirmation dialog that lists what is being deleted
+
+Covers: US 03.01.01 to 03.07.01, 03.09.01, 03.10.01
+
+ 
+
+### M18 Admin notif log
+<img width="260" height="558" alt="M18 notif log" src="https://github.com/user-attachments/assets/fd2701a6-0e79-4bb1-b200-07c2f1d9483a" />
+
+1. Notifications log and messages
+
+2. Lottery results sent
+
+3. Owner to entrant messages
+
+4. Export to CSV for offline view
+
+Covers: US 03.08.01, 03.12.01
 
 
 
