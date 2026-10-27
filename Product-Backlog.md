@@ -1,6 +1,6 @@
 ## Backlog Summary
 
-**66 user stories** from the [project description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html). Each story has one github issue. **32 stories** are planned for project part 3.  
+**66 user stories** from the [project description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html). Each story has one github issue. **33 stories** are planned for project part 3.  
 
 Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort required considering the perceived complexity of the acceptance criteria. Stories which required a simple feature such as searching or entering information had the lowest story points. Stories using technologies we have never used before such as notifications had the highest story points. Risk level was determined by the whether there is any unknown technology or potential to break the database if the feature does not work properly. The stories assigned for the halfway point were determined by which features are essential for the core functionality of the app. We intend for the app to be able to have core functionality working such as browsing campsites, going through the whole lottery process and booking campsites. 
 
@@ -46,7 +46,7 @@ Story points used the Fibonacci sequence(1,2,3,5,8,...) as a measure of effort r
 | 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 2 | low | no | #19 |
 | 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 1 | low | yes | #20 |
 | 01.08.01 | As an entrant, I want to delete my profile. | 1 | medium | yes | #21 |
-| 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 5 | high | no | #22 |
+| 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 1 | low | yes | #22 |
 | 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 2 | low | no | #23 |
 | 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | low | yes | #24 |
 | 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 3 | low | no | #25 |
