@@ -32,8 +32,8 @@ The following diagram illustrates the organization of the application's main UI 
 
 ### Application Structure
 
-<img width="2112" height="1069" alt="application_structure" src="https://github.com/user-attachments/assets/63350426-48ac-40e2-9729-6d0488ff48c6" />
 
 
+<img width="1800" height="1000" alt="application_structure(1)" src="https://github.com/user-attachments/assets/908a7535-d779-489f-8308-dbdf5a225443" />
 
 ---
