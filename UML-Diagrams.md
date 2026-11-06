@@ -32,8 +32,7 @@ The following diagram illustrates the organization of the application's main UI 
 
 ### Application Structure
 
-
-<img width="1362" height="821" alt="atomic_cryptids_uml-Application architecture drawio" src="https://github.com/user-attachments/assets/edd846b5-2b69-4a12-869f-1730e626454a" />
+<img width="2112" height="1469" alt="application_structure" src="https://github.com/user-attachments/assets/63350426-48ac-40e2-9729-6d0488ff48c6" />
 
 
 
