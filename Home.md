@@ -20,3 +20,5 @@ Welcome to the Wiki. Below is the breakdown of roles and links to the four proje
 
 **[Tool Use and Github Tracking](https://github.com/CMPUT301F26Atomic/Atomic-Cryptids/wiki/Tool-Use)**
 
+**[UML Diagrams](https://github.com/CMPUT301F26Atomic/Atomic-Cryptids/wiki/UML-Diagrams)**
+
