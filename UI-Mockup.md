@@ -112,17 +112,15 @@ Covers: US 01.12.01
 
 
 ### M7 Lottery won: confirmation and decline
-<img width="367" height="783" alt="M7 Won the lottery" src="https://github.com/user-attachments/assets/7d7d402d-6ed2-458a-b8b6-b8159f79163e" />
+<img width="192" height="410" alt="won lottery" src="https://github.com/user-attachments/assets/76672840-5454-48ff-822e-d1ea459413c1" />
 
 1. Deadline to respond from lottery period
 
-2. Campsite selector, only enabled for multi lotteries
+2. Calendar: with available dates shown
 
-3. Calendar: with available dates shown
+3. Confirm creates the reservations and a confirmation.
 
-4. Rules and policy acknowledgement
-
-5. Confirm creates the reservations and a confirmation. Decline releases the spot
+4. Decline releases the spot
 Covers: US 01.04.01, 01.04.02, 01.04.03, 01.05.01, 02.11.01
 
 
