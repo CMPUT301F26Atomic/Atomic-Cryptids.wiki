@@ -153,17 +153,23 @@ Covers: US 02.01.01, 02.03.01
 
 
 ### M11 Register / edit campsite
-<img width="321" height="688" alt="M11 campsite register" src="https://github.com/user-attachments/assets/ccd1df8f-7ca4-4ed6-9c2b-4c83c04109e5" />
+<img width="316" height="683" alt="dashboard campiste owner" src="https://github.com/user-attachments/assets/bca0646e-1327-4f0e-9fd8-f6ebb992121f" />
 
-1. Name, description/amenities, maximum occupancy, price
+1. User has ability to switch view to other campsites
 
-2. Map pin for the geolocation
+2. Name, description/amenities, maximum occupancy, price
+
+3. Declare availability
 
 3. Optional promotional image
 
 4. Tags
 
-5. Publish or save as draft
+5. Publish and subsequently generate QR code
+
+6. View all reservations
+
+7. Redirects campsite owner to lotteries page
 
 Covers: US 02.01.01, 02.01.02, 02.01.03
 
