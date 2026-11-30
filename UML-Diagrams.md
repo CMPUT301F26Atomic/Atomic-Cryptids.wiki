@@ -20,8 +20,8 @@ The diagram focuses on:
 - **Reservation:** Represents a campsite reservation, including its dates and status.
 
 ### Class Diagram
-<img width="1800" height="1000" alt="atomic_cryptids_uml_updated" src="https://github.com/user-attachments/assets/452c0131-c9c3-437e-9e0a-421543144cc0" />
 
+<img width="1000" height="900" alt="atomic_cryptids_uml_updated-Core domain UML" src="https://github.com/user-attachments/assets/378e2b86-50d0-4b0a-9e51-277d1b35d486" />
 
 
 
