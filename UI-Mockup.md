@@ -8,7 +8,9 @@ Conventions: green filled button = primary action; shaded button = secondary; re
 
 
 ### M1 Launch and Role selection
-<img width="354" height="768" alt="M1 launch" src="https://github.com/user-attachments/assets/cd93fb92-ac1c-4af3-8e53-b703ca7edd99" />
+<img width="247" height="547" alt="launch" src="https://github.com/user-attachments/assets/74316f4d-1912-489f-b5f4-16da9178398b" />
+
+
 
 1. No need for account creation
 
@@ -51,7 +53,8 @@ Covers: US 01.07.03, 01.08.01, 01.08.02, 01.10.01, 01.11.01
 
 ## Camper
 ### M2 Campsite search and filters
-<img width="303" height="733" alt="M2 campsite search" src="https://github.com/user-attachments/assets/66d7d980-cf56-4f2b-81c0-de6e3b93ab34" />
+<img width="215" height="517" alt="search campsite " src="https://github.com/user-attachments/assets/8f7ec87c-3a08-49bd-bc54-afd4d444d261" />
+
 
 1. Free-text search using campsite name and park
 
@@ -65,11 +68,12 @@ Covers: US 01.01.01, 01.01.02
 
 
 ### M3 Results list
-<img width="330" height="707" alt="M3 search results" src="https://github.com/user-attachments/assets/34bee49f-bb2a-4661-a450-ece80074a9aa" />
+<img width="230" height="504" alt="search results" src="https://github.com/user-attachments/assets/d9f1ad6c-bb81-4484-9ee4-a5008250e127" />
+
 
 1. Activate filters are repeated so the user knows why the results appear
 
-2. Cards show name an active Lottery badge.
+2. Upon clicking on campsites users are able to learn if there are any active lotteries
 
 3. Campsites without lottery are still shown
 
