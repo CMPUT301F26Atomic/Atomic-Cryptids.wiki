@@ -121,11 +121,12 @@ Covers: US 01.12.01
 3. Confirm creates the reservations and a confirmation.
 
 4. Decline releases the spot
+
 Covers: US 01.04.01, 01.04.02, 01.04.03, 01.05.01, 02.11.01
 
 
 ### M8 reservations and cancelations  
-<img width="367" height="786" alt="M8 scanel my reservation" src="https://github.com/user-attachments/assets/ae0e57c9-8d0a-4718-9f05-a3c414413953" />
+<img width="191" height="407" alt="reservation history" src="https://github.com/user-attachments/assets/91059215-f013-41aa-b2dd-a512f5816f29" />
 
 1. Active and past tabs. Rejected and cancelled reservations
 
